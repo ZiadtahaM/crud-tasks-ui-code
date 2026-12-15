@@ -1,5 +1,7 @@
 # CRUD tasks UI
 
+The login screen is a stub: `LoginService` is an empty class, so nothing is checked and nothing guards the admin screens. The rest of the workspace is a working set of task screens that keep their data in memory.
+
 An Angular 14 workspace with two applications, `admin` and `user`, around a task list: the admin side manages users and tasks, the user side reads and opens them.
 
 ## What is in here
