@@ -1,15 +1,23 @@
-# CRUD Tasks UI
+# CRUD tasks UI
 
-Angular workspace with admin and user apps for creating, editing and managing tasks.
+An Angular 14 workspace with two applications, `admin` and `user`, around a task list: the admin side manages users and tasks, the user side reads and opens them.
 
-**Live demo:** https://ziadtaham.github.io/crud-tasks-ui-code/
+## What is in here
 
-## Stack
-Angular (multi-project workspace), TypeScript, reactive forms.
+- `projects/admin` - login screen, user management, and add/list task screens.
+- `projects/user` - the task list and a task detail screen.
+- `projects/*/src/app/**/services/` - a service per feature: `users`, `tasks`, `login`.
+- Angular Material and Bootstrap 4 for the UI.
 
-## Run locally
-```
-npm install
-ng serve user
-ng serve admin
-```
+## What it does
+
+Routes between the login screen, the user list and the task screens, and holds the data in the services.
+
+## What it is not
+
+- No backend: the services keep their data in memory, so a reload starts over.
+- `LoginService` is an empty class. There is no authentication, no token, and nothing is checked before the admin screens open.
+
+## Running it
+
+`npm install`, then `npm start` and pick a project with `ng serve admin` or `ng serve user`.
