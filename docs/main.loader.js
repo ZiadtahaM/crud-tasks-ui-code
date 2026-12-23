@@ -6,7 +6,8 @@
       return r.text();
     });
   })).then(function (t) {
-    var blob = new Blob([t.join("")], { type: "text/javascript" });
+    var text = t.map(function (x) { return x.replace(/\r?\n$/, ""); }).join("");
+    var blob = new Blob([text], { type: "text/javascript" });
     var s = document.createElement("script");
     s.src = URL.createObjectURL(blob);
     document.body.appendChild(s);
